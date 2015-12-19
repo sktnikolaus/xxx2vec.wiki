@@ -8,6 +8,9 @@ Sample Data & Project's Goal: We use 2 different types of Reddit posts (http://w
 The idea came from https://districtdatalabs.silvrback.com/modern-methods-for-sentiment-analysis. We simply average over all word vectors in one paragraph to obtain the vector representation of the paragraph. The result is displayed here:
 ![Word2Vec_averaged](https://cloud.githubusercontent.com/assets/11748161/11915227/bb5ea5c0-a651-11e5-96e3-d5e1e7cfc70f.png) 
 
+It can be seen that there are some regions in the 2 dimensional vector space are more populated of posts of one type, however, no clear discrimination can be obtained. This shows that sufficient context cannot be captured by just averaging over the word vectors.
+
+2.) Doc2Vec - tbd
 
 
 
