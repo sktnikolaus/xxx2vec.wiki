@@ -16,7 +16,8 @@ The results are displayed here:
 
 ![Image 2](https://cloud.githubusercontent.com/assets/11748161/11972469/9f80a814-a901-11e5-8bef-dd08fd0e335a.png)
 
-In order to actually explore the content and the semantic meaning in a better way, I made a small visualization here:
+In order to actually explore the content and the semantic meaning in a better way, I made a small visualization here ([insert link]). When observing closely, some pattern similarities/semantic clusters are observable. 
+
 
 
 
