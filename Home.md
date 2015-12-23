@@ -10,7 +10,12 @@ The idea came from https://districtdatalabs.silvrback.com/modern-methods-for-sen
 
 It can be seen that there are some regions in the 2 dimensional vector space are more populated of posts of one type, however, no clear discrimination can be obtained. This shows that sufficient context cannot be captured by just averaging over the word vectors. Maybe that only works for very short posts and sentences as https://districtdatalabs.silvrback.com/modern-methods-for-sentiment-analysis suggests.
 
-2.) Doc2Vec - tbd
+2.) Doc2Vec with gensim - adding a representation for paragraphs
+We are trying now the suggested modification of word2vec that incorporates the 'paragraph vector' as Le & Mikolov described here: http://arxiv.org/pdf/1405.4053v2.pdf. By doing that, the model should learn representations of an aggregated level and improve the semantic meaningfulness.
+The results are displayed here:
+
+
+In order to have the 
 
 
 
