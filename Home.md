@@ -14,8 +14,9 @@ It can be seen that there are some regions in the 2 dimensional vector space are
 We are trying now the suggested modification of word2vec that incorporates the 'paragraph vector' as Le & Mikolov described here: http://arxiv.org/pdf/1405.4053v2.pdf. By doing that, the model should learn representations of an aggregated level and improve the semantic meaningfulness.
 The results are displayed here:
 
+![Image 2](https://cloud.githubusercontent.com/assets/11748161/11972469/9f80a814-a901-11e5-8bef-dd08fd0e335a.png)
 
-In order to have the 
+In order to actually explore the content and the semantic meaning in a better way, I made a small visualization here:
 
 
 
