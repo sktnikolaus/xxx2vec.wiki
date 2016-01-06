@@ -18,7 +18,7 @@ The results are displayed here:
 
 ![Image 2](https://cloud.githubusercontent.com/assets/11748161/11972469/9f80a814-a901-11e5-8bef-dd08fd0e335a.png)
 
-In order to actually explore the content and the semantic meaning in a better way, I made a small visualization here (http://doc2vec2.appspot.com/), where each paragraph vector representation is directly associated with the corresponding paragraph when hovering over the respective 'dot' in the 2 dimensional representation. When observing closely, some pattern similarities/semantic clusters are observable. 
+In order to actually explore the content and the semantic meaning in a better way, I made a small visualization here (http://doc2vec2.appspot.com/), where each paragraph vector representation is directly associated with the corresponding paragraph when hovering over the respective 'dot' in the 2 dimensional representation (after taking the two principal components of the vectors). When observing closely, some pattern similarities/semantic clusters are observable. 
 
 
 
